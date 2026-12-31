@@ -1,8 +1,8 @@
 # Muse Invite Code DBIK31 — Redeem Within 48 Hours | Muse 邀请码 DBIK31
 
-**Disclosure / 披露:** This page contains my personal Muse invite code, **DBIK31**. It has already been redeemed 14 times (as of Dec 29, 2026; 16 uses left per the invite screen, first come first served). If you join Muse and redeem it within 48 hours, you get 1 billion Muse tokens and I get the same bonus, under the terms shown on Muse's invite screen. The code is free — never pay anyone for an invite code, and never share your password or verification code.
+**Disclosure / 披露:** This page contains my personal Muse invite code, **DBIK31**. It has already been redeemed 14 times (as of Dec 31, 2026; 16 uses left per the invite screen, first come first served). If you join Muse and redeem it within 48 hours, you get 1 billion Muse tokens and I get the same bonus, under the terms shown on Muse's invite screen. The code is free — never pay anyone for an invite code, and never share your password or verification code.
 
-这是我本人的 Muse 邀请码 **DBIK31**，已成功邀请 14 次（截至 2026-12-29，还可使用 16 次，以邀请页显示为准，先到先得）。加入后 48 小时内兑换，双方各得 10 亿 Muse 词元（以邀请/兑换页面条款为准）。邀请码完全免费，请勿付费买码，也不要向任何人提供密码或验证码。
+这是我本人的 Muse 邀请码 **DBIK31**，已成功邀请 14 次（截至 2026-12-31，还可使用 16 次，以邀请页显示为准，先到先得）。加入后 48 小时内兑换，双方各得 10 亿 Muse 词元（以邀请/兑换页面条款为准）。邀请码完全免费，请勿付费买码，也不要向任何人提供密码或验证码。
 
 ## How to redeem / 怎么兑换
 
@@ -30,6 +30,8 @@ In my first two weeks it has / 头两周它帮我做了这些：
 - Work spreadsheets with formulas intact and figures checked line by line / 做数据表，公式保留、数字逐项核对
 - Mailbox cleanup and invoice tallying / 整理邮箱、统计发票
 - Mini-program and mini-game prototypes through several playable iterations / 小程序和小游戏原型，迭代到能玩
+- A self-study English classroom I built with Muse — flashcards, listening, close reading, fill-in-the-blank exercises and a mistakes corner; one lesson a day, with my sentences marked and corrected / 用 Muse 搭的英语自学教室：词卡、听力、精读、填空、错题席，每天一课，批改我的造句
+- Scheduled daily Xiaohongshu (RED) image posts, published automatically, with performance data reported back to me / 每天定时自动发小红书图文，并汇报数据
 
 It remembers what I told it across days, keeps topics in separate chats, and syncs between phone and computer. It is not magic — I still check its numbers and correct its mistakes — but it writes corrections down and applies them next time.
 
