@@ -1,8 +1,8 @@
 # Muse Invite Code DBIK31 — Redeem Within 48 Hours | Muse 邀请码 DBIK31
 
-**Disclosure / 披露:** This page contains my personal Muse invite code, **DBIK31**. It has already been redeemed 14 times (as of Dec 31, 2026; 16 uses left per the invite screen, first come first served). If you join Muse and redeem it within 48 hours, you get 1 billion Muse tokens and I get the same bonus, under the terms shown on Muse's invite screen. The code is free — never pay anyone for an invite code, and never share your password or verification code.
+**Disclosure / 披露:** This page contains my personal Muse invite code, **DBIK31**. It has already been redeemed 15 times (as of Jan 1, 2027; 15 uses left per the invite screen, first come first served). If you join Muse and redeem it within 48 hours, you get 1 billion Muse tokens and I get the same bonus, under the terms shown on Muse's invite screen. The code is free — never pay anyone for an invite code, and never share your password or verification code.
 
-这是我本人的 Muse 邀请码 **DBIK31**，已成功邀请 14 次（截至 2026-12-31，还可使用 16 次，以邀请页显示为准，先到先得）。加入后 48 小时内兑换，双方各得 10 亿 Muse 词元（以邀请/兑换页面条款为准）。邀请码完全免费，请勿付费买码，也不要向任何人提供密码或验证码。
+这是我本人的 Muse 邀请码 **DBIK31**，已成功邀请 15 次（截至 2027-01-01，还可使用 15 次，以邀请页显示为准，先到先得）。加入后 48 小时内兑换，双方各得 10 亿 Muse 词元（以邀请/兑换页面条款为准）。邀请码完全免费，请勿付费买码，也不要向任何人提供密码或验证码。
 
 ## How to redeem / 怎么兑换
 
